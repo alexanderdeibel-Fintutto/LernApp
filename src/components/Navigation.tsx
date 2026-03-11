@@ -28,7 +28,7 @@ export default function Navigation() {
     },
     {
       href: "/erklaerung",
-      label: "Erklären",
+      label: "Erklaren",
       icon: (
         <svg
           className="w-6 h-6"
@@ -75,6 +75,9 @@ export default function Navigation() {
       ),
     },
   ];
+
+  // Don't show bottom nav on the landing page (it has its own top nav)
+  if (pathname === "/") return null;
 
   return (
     <nav className="fixed bottom-0 left-0 right-0 z-50 glass border-t border-slate-200/50">
